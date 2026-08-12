@@ -103,7 +103,7 @@ public:
 protected:
 
   /*! \brief Converts c++ style char escape sequences back to char.
-    * Supports: \\a \\v \\n \\t \\r \\" \\0 \\f \\? \\' \\\\
+    * Supports: \\a \\b \\v \\n \\t \\r \\" \\0 \\f \\? \\' \\\\
     \param strInput string contains the string to be unescaped.
     \return unescaped string.
     */
