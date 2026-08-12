@@ -876,8 +876,8 @@ public:
   ///   // Minimal demo example, in reality bigger and loop to transfer all
   ///   kodi::addon::PVRProvider provider;
   ///   provider.SetUniqueId(123);
-  ///   provider.SetProviderName("My provider name");
-  ///   provider.SetProviderType(PVR_PROVIDER_TYPE_SATELLITE);
+  ///   provider.SetName("My provider name");
+  ///   provider.SetType(PVR_PROVIDER_TYPE_SATELLITE);
   ///   ...
   ///
   ///   // Give it now to Kodi
