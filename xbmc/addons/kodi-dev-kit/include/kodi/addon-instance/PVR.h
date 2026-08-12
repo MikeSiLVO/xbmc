@@ -693,7 +693,8 @@ public:
   //----------------------------------------------------------------------------
 
   //==========================================================================
-  /// @brief **Callback to Kodi Function**\nAdd or replace a menu hook for the context menu for this add-on
+  /// @brief **Callback to Kodi Function**\n
+  /// Add or replace a menu hook for the context menu for this add-on
   ///
   /// This is a callback function, called from addon to give Kodi his context menu's.
   ///
@@ -2676,7 +2677,7 @@ public:
   ///
   /// @remarks Optional, and only called if both @ref PVRCapabilities::SetSupportsRecordings()
   /// and @ref PVRCapabilities::SetSupportsMultipleRecordedStreams() are set to true. If
-  /// @refPVRCapabilities::SetSupportsMultipleRecordedStreams() is set to false,
+  /// @ref PVRCapabilities::SetSupportsMultipleRecordedStreams() is set to false,
   /// @ref IsRealTimeStream() will be called to check real time status for recorded streams.
   ///
   virtual PVR_ERROR IsRecordedStreamRealTime(int64_t streamId, bool& isRealTime)
@@ -2696,7 +2697,7 @@ public:
   ///
   /// @remarks Optional, and only called if both @ref PVRCapabilities::SetSupportsRecordings()
   /// and @ref PVRCapabilities::SetSupportsMultipleRecordedStreams() are set to true. If
-  /// @refPVRCapabilities::SetSupportsMultipleRecordedStreams() is set to false, @ref PauseStream()
+  /// @ref PVRCapabilities::SetSupportsMultipleRecordedStreams() is set to false, @ref PauseStream()
   /// will be called to pause recorded streams.
   ///
   virtual PVR_ERROR PauseRecordedStream(int64_t streamId, bool paused)
@@ -2716,7 +2717,7 @@ public:
   ///
   /// @remarks Optional, and only called if both @ref PVRCapabilities::SetSupportsRecordings()
   /// and @ref PVRCapabilities::SetSupportsMultipleRecordedStreams() are set to true. If
-  /// @refPVRCapabilities::SetSupportsMultipleRecordedStreams() is set to false,
+  /// @ref PVRCapabilities::SetSupportsMultipleRecordedStreams() is set to false,
   /// @ref GetStreamTimes() will be called to obtain times for recorded streams.
   ///
   virtual PVR_ERROR GetRecordedStreamTimes(int64_t streamId, kodi::addon::PVRStreamTimes& times)

@@ -29,7 +29,7 @@
 
 #pragma mark - internal key press methods
 
-//! @Todo: factor out siriremote customcontroller to a setting?
+//! @todo factor out siriremote customcontroller to a setting?
 // allow to select multiple customcontrollers via setting list?
 - (void)sendButtonPressed:(int)buttonId
 {

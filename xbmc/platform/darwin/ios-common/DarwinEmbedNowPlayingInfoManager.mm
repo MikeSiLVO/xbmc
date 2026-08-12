@@ -78,7 +78,7 @@
   if (id total = item[@"total"])
     dict[MPNowPlayingInfoPropertyPlaybackQueueCount] = total;
 
-  /*! @Todo additional properties?
+  /*! @todo additional properties?
    other properties can be set:
    MPMediaItemPropertyAlbumTrackCount
    MPMediaItemPropertyComposer

@@ -128,7 +128,7 @@ namespace UPNP
 
   /*!
    * @brief Provided a given object id, encode it into a safe format to provide to UPnP clients
-   * @Note base64 is currently used as the safe format
+   * @note base64 is currently used as the safe format
    * @param id the object it to encode
    * @return the encoded object id
   */
@@ -136,7 +136,7 @@ namespace UPNP
 
   /*!
    * @brief Provided a given encoded object id, decode it into a format known by the application
-   * @Note base64 is currently used as the expected input format
+   * @note base64 is currently used as the expected input format
    * @param id the object it to decode
    * @return the decoded object id
   */

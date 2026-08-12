@@ -330,7 +330,7 @@ int CAEEncoderFFmpeg::Encode(uint8_t *in, int in_size, uint8_t *out, int out_siz
                             FFMpegErrorToString(err));
 
     err = avcodec_receive_packet(m_CodecCtx, pkt);
-    //! @TODO: This is a workaround for our current design. The caller should be made
+    //! @todo This is a workaround for our current design. The caller should be made
     // aware of the potential error values to use the ffmpeg API in a proper way, which means
     // copying with EAGAIN and multiple packet output.
     // For the current situation there is a relationship implicitly assumed of:

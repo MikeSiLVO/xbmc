@@ -53,7 +53,7 @@ struct DiscInfo
 };
 
 /*! \brief Try to probe the provided media path as a DVD
-    \param mediaPath The disc mediapath (e.g. /dev/cdrom, D\://, etc)
+    \param mediaPath The disc mediapath (e.g. /dev/cdrom, `D://`, etc)
     \return the DiscInfo for the given media path (might be an empty struct)
 */
 DiscInfo ProbeDVDDiscInfo(const std::string& mediaPath);

@@ -76,7 +76,7 @@ public:
   /*!
    * \brief Set the raw command-line arguments
    *
-   * \args The arguments. Note that the leading argument is the executable path
+   * \param args The arguments. Note that the leading argument is the executable path
    * name.
    */
   void SetRawArgs(std::vector<std::string> args);

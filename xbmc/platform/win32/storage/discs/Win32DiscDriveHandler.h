@@ -24,31 +24,31 @@ public:
   ~CWin32DiscDriveHandler() override = default;
 
   /*! \brief Get the optical drive state provided its device path
-  * \param devicePath the path for the device drive (e.g. D\://)
+  * \param devicePath the path for the device drive (e.g. `D://`)
   * \return The drive state
   */
   DriveState GetDriveState(const std::string& devicePath) override;
 
   /*! \brief Get the optical drive tray state provided the drive device path
-  * \param devicePath the path for the device drive (e.g. D\://)
+  * \param devicePath the path for the device drive (e.g. `D://`)
   * \return The drive state
   */
   TrayState GetTrayState(const std::string& devicePath) override;
 
   /*! \brief Eject the provided drive device
-  * \param devicePath the path for the device drive (e.g. D\://)
+  * \param devicePath the path for the device drive (e.g. `D://`)
   */
   bool EjectDriveTray(const std::string& devicePath) override;
 
   /*! \brief Close the provided drive device
   * \note Some drives support closing apart from opening/eject
-  * \param devicePath the path for the device drive (e.g. D\://)
+  * \param devicePath the path for the device drive (e.g. `D://`)
   */
   bool CloseDriveTray(const std::string& devicePath) override;
 
   /*! \brief Toggle the state of a given drive device
   *
-  * \param devicePath the path for the device drive (e.g. D\://)
+  * \param devicePath the path for the device drive (e.g. `D://`)
   */
   bool ToggleDriveTray(const std::string& devicePath) override;
 };

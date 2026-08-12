@@ -150,7 +150,7 @@ EdgeInsets GetScreenEdgeInsets(NSUInteger screenIdx)
   NSScreen* pScreen = NSScreen.screens[screenIdx];
 
   // Update safeareainsets (display may have a notch)
-  //! @TODO update code block once minimal SDK version is bumped to at least 12.0 (remove NSInvocation and selector)
+  //! @todo update code block once minimal SDK version is bumped to at least 12.0 (remove NSInvocation and selector)
   auto safeAreaInsetsSelector = @selector(safeAreaInsets);
   if ([pScreen respondsToSelector:safeAreaInsetsSelector])
   {

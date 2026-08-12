@@ -299,14 +299,14 @@ public:
   [[nodiscard]] static std::string MillisecondsToTimeString(std::chrono::milliseconds milliSeconds);
 
   /*! \brief check whether a string is a natural number.
-   Matches [ \t]*[0-9]+[ \t]*
+   Matches `[ \t]*[0-9]+[ \t]*`
    \param str the string to check
    \return true if the string is a natural number, false otherwise.
    */
   [[nodiscard]] static bool IsNaturalNumber(std::string_view str) noexcept;
 
   /*! \brief check whether a string is an integer.
-   Matches [ \t]*[\-]*[0-9]+[ \t]*
+   Matches `[ \t]*[\-]*[0-9]+[ \t]*`
    \param str the string to check
    \return true if the string is an integer, false otherwise.
    */

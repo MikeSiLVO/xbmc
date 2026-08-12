@@ -347,8 +347,8 @@ private:
 /// | <b>`name`</b>                                         | The name of the decoder used in Kodi for display.
 /// | <b>`tags`</b>                                         | Boolean to point out that addon can bring own information to replayed file, if <b>`false`</b> only the file name is used as info.<br>If <b>`true`</b>, @ref CInstanceAudioDecoder::ReadTag is used and must be implemented.
 /// | <b>`tracks`</b>                                       | Boolean to in inform one file can contains several different streams.
-/// | <b>`<support><extension name="..." /></support>`</b>  | The file extensions / styles supported by this addon.\nOptional can be with `<description>` and `<icon>`additional info added where used for list views in Kodi.
-/// | <b>`<support><mimetype name="..." /></support>`</b>   | A stream URL mimetype where can be used to force to this addon.\nOptional can be with ``<description>` and `<icon>`additional info added where used for list views in Kodi.
+/// | <b>`<support><extension name="..." /></support>`</b>  | The file extensions / styles supported by this addon.<br>Optional can be with `<description>` and `<icon>`additional info added where used for list views in Kodi.
+/// | <b>`<support><mimetype name="..." /></support>`</b>   | A stream URL mimetype where can be used to force to this addon.<br>Optional can be with ``<description>` and `<icon>`additional info added where used for list views in Kodi.
 ///
 /// --------------------------------------------------------------------------
 ///

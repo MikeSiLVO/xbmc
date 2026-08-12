@@ -207,7 +207,7 @@ namespace XBMCAddon
     ///
     /// @note The result is platform-specific. Only useful if you are coding
     ///       for multiple platforms for fixing slash problems
-    ///         (e.g. Corrects 'Z://something' -> 'Z:\something').
+    ///         (e.g. Corrects `Z://something` -> `Z:\something`).
     ///
     ///
     /// ------------------------------------------------------------------------

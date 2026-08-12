@@ -24,7 +24,7 @@ public:
   /**
    * Construct wl_shell_surface for given surface
    *
-   * \parma handler shell surface handler
+   * \param handler shell surface handler
    * \param connection connection global
    * \param surface surface to make shell surface for
    * \param title title of the surfae

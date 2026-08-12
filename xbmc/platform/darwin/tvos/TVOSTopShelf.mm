@@ -214,7 +214,7 @@ void CTVOSTopShelf::RunTopShelf()
   std::vector<std::string> split = StringUtils::Split(m_url, "/");
   std::string url = Base64::Decode(split[4]);
 
-  //!@Todo handle tvcontentitem.displayurl. Should show topshelf item video info
+  //!@todo handle tvcontentitem.displayurl. Should show topshelf item video info
   //  check split[2] for url type (display or play)
 
   // its a bit ugly, but only way to get resume window to show
