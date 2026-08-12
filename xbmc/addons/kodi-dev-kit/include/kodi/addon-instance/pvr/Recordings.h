@@ -99,7 +99,7 @@ public:
   /// | **Flags** | `std::string` | @ref PVRRecording::SetFlags "SetFlags" | @ref PVRRecording::GetFlags "GetFlags" | *optional*
   /// | **Size in bytes** | `std::string` | @ref PVRRecording::SetSizeInBytes "SetSizeInBytes" | @ref PVRRecording::GetSizeInBytes "GetSizeInBytes" | *optional*
   /// | **Client provider unique identifier** | `int` | @ref PVRChannel::SetClientProviderUid "SetClientProviderUid" | @ref PVRTimer::GetClientProviderUid "GetClientProviderUid" | *optional*
-  /// | **Provider name** | `std::string` | @ref PVRChannel::SetProviderName "SetProviderlName" | @ref PVRChannel::GetProviderName "GetProviderName" | *optional*
+  /// | **Provider name** | `std::string` | @ref PVRRecording::SetProviderName "SetProviderName" | @ref PVRRecording::GetProviderName "GetProviderName" | *optional*
   /// | **Parental rating age** | `unsigned int` | @ref PVRRecording::SetParentalRating "SetParentalRating" | @ref PVRRecording::GetParentalRating "GetParentalRating" | *optional*
   /// | **Parental rating code** | `std::string` | @ref PVRRecording::SetParentalRatingCode "SetParentalRatingCode" | @ref PVRRecording::GetParentalRatingCode "GetParentalRatingCode" | *optional*
   /// | **Parental rating icon** | `std::string` | @ref PVRRecording::SetParentalRatingIcon "SetParentalRatingIcon" | @ref PVRRecording::GetParentalRatingIcon "GetParentalRatingIcon" | *optional*
@@ -347,7 +347,7 @@ public:
   /// @brief **optional**\n
   /// Genre sub type.
   ///
-  /// Subtypes groups related to set by @ref SetGenreType:
+  /// Subtypes groups related to set by @ref SetGenreType "SetGenreType":
   /// | Main genre type | List with available sub genre types
   /// |-----------------|-----------------------------------------
   /// | @ref EPG_EVENT_CONTENTMASK_UNDEFINED | Nothing, should be 0

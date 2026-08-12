@@ -302,7 +302,7 @@ public:
   ///
   /// @copydetails EPG_EVENT_CONTENTMASK
   ///
-  /// Subtypes groups related to set by @ref SetGenreType:
+  /// Subtypes groups related to set by @ref SetGenreType "SetGenreType":
   /// | Main genre type | List with available sub genre types
   /// |-----------------|-----------------------------------------
   /// | @ref EPG_EVENT_CONTENTMASK_UNDEFINED | Nothing, should be 0

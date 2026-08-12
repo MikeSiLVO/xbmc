@@ -39,7 +39,7 @@ extern "C"
   /// @defgroup cpp_kodi_addon_pvr_Defs_Channel_PVR_PROVIDER_TYPE enum PVR_PROVIDER_TYPE
   /// @ingroup cpp_kodi_addon_pvr_Defs_Channel
   /// @brief **PVR provider types**\n
-  /// Used on @ref kodi::addon::PVRProvider:SetProviderType() value to set related
+  /// Used on @ref kodi::addon::PVRProvider::SetType() value to set related
   /// type.
   ///
   ///@{

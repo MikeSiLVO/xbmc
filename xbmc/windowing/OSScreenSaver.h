@@ -59,7 +59,7 @@ public:
   /**
    * Do not allow the OS screen saver to become active
    *
-   * Calling this function multiple times without calling \ref Unhibit
+   * Calling this function multiple times without calling \ref Uninhibit
    * MUST NOT produce any side-effects.
    */
   virtual void Inhibit() = 0;
