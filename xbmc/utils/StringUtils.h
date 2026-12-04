@@ -583,3 +583,5 @@ using KODI::UTILS::sortstringbyname;
 using KODI::UTILS::StringUtils;
 
 void KodiReviewPointer(char *p, const int &n);
+
+int KodiReviewLong(int alpha, int beta, int gamma, int delta, int epsilon, int zeta, int eta, int theta);
