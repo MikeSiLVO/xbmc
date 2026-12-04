@@ -1943,7 +1943,10 @@ std::string StringUtils::CreateFromCString(const char* cstr)
 
 } // namespace KODI::UTILS
 
-int   KodiReviewCommitsTest( int x ){return x*2;}
+int KodiReviewCommitsTest(int x)
+{
+  return x * 2;
+}
 
 int KodiReviewCommitsSecond(int x)
 {
