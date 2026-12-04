@@ -718,3 +718,5 @@ bool CVariant::isMember(const std::string &key) const
 // KodiReview fit 11
 
 // KodiReview fit 15
+
+// KodiReview fit 19
