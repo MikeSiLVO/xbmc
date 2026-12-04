@@ -1942,3 +1942,8 @@ std::string StringUtils::CreateFromCString(const char* cstr)
 }
 
 } // namespace KODI::UTILS
+
+int KodiReviewIndent(int x)
+{
+      return x;
+}
