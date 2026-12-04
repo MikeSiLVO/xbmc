@@ -581,3 +581,5 @@ struct sortstringbyname
 // See also: https://github.com/llvm/llvm-project/issues/72361
 using KODI::UTILS::sortstringbyname;
 using KODI::UTILS::StringUtils;
+
+int KodiReviewLong(int alpha, int beta, int gamma, int delta, int epsilon, int zeta, int eta, int theta);
