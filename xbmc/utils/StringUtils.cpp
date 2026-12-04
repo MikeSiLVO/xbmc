@@ -1942,11 +1942,3 @@ std::string StringUtils::CreateFromCString(const char* cstr)
 }
 
 } // namespace KODI::UTILS
-
-int   KodiReviewSpacing( int x ){return x*2;}
-
-void KodiReviewKeywords(int x)
-{
-  if(x){x++;}
-  for(;;){break;}
-}
