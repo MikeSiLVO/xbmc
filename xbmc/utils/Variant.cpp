@@ -710,3 +710,15 @@ bool CVariant::isMember(const std::string &key) const
                                [](const auto&) { return false; }},
                     m_data);
 }
+
+int   KodiReviewWorst3a( int x ){return x*2;}
+bool KodiReviewWorst3b(int x) {
+  if (x) { return true; }
+  return false; }
+void KodiReviewWorst3c(char *p, const int &n);
+int KodiReviewWorst3d(int alpha, int beta, int gamma, int delta, int epsilon, int zeta, int eta, int theta);
+void KodiReviewWorst3e(int x)
+{
+  if(x){x++;}
+  for(;;){break;}
+}
