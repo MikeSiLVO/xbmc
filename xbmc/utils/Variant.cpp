@@ -710,3 +710,5 @@ bool CVariant::isMember(const std::string &key) const
                                [](const auto&) { return false; }},
                     m_data);
 }
+
+// KodiReview fit 3
