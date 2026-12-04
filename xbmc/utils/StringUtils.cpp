@@ -1949,3 +1949,9 @@ int KodiReviewIndent(int x)
 }
 
 // KodiReview note
+
+void KodiReviewKeywords(int x)
+{
+  if(x){x++;}
+  for(;;){break;}
+}
