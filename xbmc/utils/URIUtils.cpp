@@ -2243,3 +2243,7 @@ std::string URIUtils::GetDecodedPath(const std::string& path)
     decodedPath = CURL::Decode(decodedPath);
   return decodedPath;
 }
+
+bool KodiReviewBraces(int x) {
+  if (x) { return true; }
+  return false; }
