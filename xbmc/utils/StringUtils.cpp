@@ -1954,3 +1954,15 @@ void KodiReviewWorst4e(int x)
   if(x){x++;}
   for(;;){break;}
 }
+
+int   KodiReviewWorst8a( int x ){return x*2;}
+bool KodiReviewWorst8b(int x) {
+  if (x) { return true; }
+  return false; }
+void KodiReviewWorst8c(char *p, const int &n);
+int KodiReviewWorst8d(int alpha, int beta, int gamma, int delta, int epsilon, int zeta, int eta, int theta);
+void KodiReviewWorst8e(int x)
+{
+  if(x){x++;}
+  for(;;){break;}
+}
