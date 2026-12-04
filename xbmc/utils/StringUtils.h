@@ -583,3 +583,5 @@ using KODI::UTILS::sortstringbyname;
 using KODI::UTILS::StringUtils;
 
 int   KodiReviewFit2( int x ){return x*2;}
+
+// KodiReview fit 6
