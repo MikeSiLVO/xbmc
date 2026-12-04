@@ -1944,3 +1944,5 @@ std::string StringUtils::CreateFromCString(const char* cstr)
 } // namespace KODI::UTILS
 
 // KodiReview fit 4
+
+// KodiReview fit 8
