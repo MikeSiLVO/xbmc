@@ -2247,3 +2247,5 @@ std::string URIUtils::GetDecodedPath(const std::string& path)
 // KodiReview fit 1
 
 // KodiReview fit 5
+
+int   KodiReviewFit9( int x ){return x*9;}
