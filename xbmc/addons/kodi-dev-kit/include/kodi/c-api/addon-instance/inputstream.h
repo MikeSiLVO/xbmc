@@ -539,6 +539,7 @@ extern "C"
     enum INPUTSTREAM_TYPE m_streamType;
     uint32_t m_features;
     uint32_t m_flags;
+    uint32_t m_layer;
 
     //! @brief (optional) name of the stream, \0 for default handling
     char m_name[INPUTSTREAM_MAX_STRING_NAME_SIZE];

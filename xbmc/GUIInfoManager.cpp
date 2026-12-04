@@ -8411,7 +8411,6 @@ constexpr std::array<InfoMap, 244> listitem_labels = {{
     {"isfinale",                      LISTITEM_IS_FINALE},
     {"islive",                        LISTITEM_IS_LIVE},
     {"tvshowdbid",                    LISTITEM_TVSHOWDBID},
-    {"albumstatus",                   LISTITEM_ALBUMSTATUS},
     {"isautoupdateable",              LISTITEM_ISAUTOUPDATEABLE},
     {"hdrtype",                       LISTITEM_VIDEO_HDR_TYPE},
     {"songvideourl",                  LISTITEM_SONG_VIDEO_URL},

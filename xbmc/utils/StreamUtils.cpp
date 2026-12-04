@@ -319,7 +319,7 @@ std::string StreamUtils::GetCodecName(int codecId, int profile)
   if (codecId == AV_CODEC_ID_DTS)
   {
     if (profile == AV_PROFILE_DTS_HD_MA)
-      codecName = "dtshd_ma";
+      codecName = "dts_hd_ma";
     else if (profile == AV_PROFILE_DTS_HD_MA_X)
       codecName = "dtshd_ma_x";
     else if (profile == AV_PROFILE_DTS_HD_MA_X_IMAX)

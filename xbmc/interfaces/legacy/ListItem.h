@@ -219,31 +219,6 @@ namespace XBMCAddon
 #ifdef DOXYGEN_SHOULD_USE_THIS
       ///
       /// \ingroup python_xbmcgui_listitem
-      /// @brief \python_func{ getDateTime() }
-      /// Returns the list item's datetime in W3C format (YYYY-MM-DDThh:mm:ssTZD).
-      ///
-      /// @return                   string or unicode - datetime string (W3C).
-      ///
-      ///
-      ///-----------------------------------------------------------------------
-      /// @python_v20 New function added.
-      ///
-      /// **Example:**
-      /// ~~~~~~~~~~~~~{.py}
-      /// ...
-      /// # getDateTime()
-      /// strDateTime = listitem.getDateTime()
-      /// ...
-      /// ~~~~~~~~~~~~~
-      ///
-      getDateTime();
-#else
-      String getDateTime();
-#endif
-
-#ifdef DOXYGEN_SHOULD_USE_THIS
-      ///
-      /// \ingroup python_xbmcgui_listitem
       /// @brief \python_func{ setDateTime(dateTime) }
       /// Sets the list item's datetime in W3C format.
       /// The following formats are supported:

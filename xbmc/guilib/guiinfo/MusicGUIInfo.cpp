@@ -371,9 +371,6 @@ bool CMusicGUIInfo::GetLabel(std::string& value,
         }
         break;
       }
-      case LISTITEM_ALBUMSTATUS:
-        value = tag->GetAlbumReleaseStatus();
-        return true;
       case LISTITEM_FILENAME:
       case LISTITEM_FILE_EXTENSION:
       case LISTITEM_FILENAME_NO_EXTENSION:

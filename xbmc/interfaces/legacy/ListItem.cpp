@@ -105,22 +105,6 @@ namespace XBMCAddon
       }
     }
 
-    String ListItem::getDateTime()
-    {
-      if (!item)
-        return "";
-
-      String ret;
-      {
-        XBMCAddonUtils::GuiLock lock(languageHook, m_offscreen);
-        const CDateTime& dateTime{item->GetDateTime()};
-        if (dateTime.IsValid())
-          ret = dateTime.GetAsW3CDateTime();
-      }
-
-      return ret;
-    }
-
     void ListItem::setDateTime(const String& dateTime)
     {
       if (!item)

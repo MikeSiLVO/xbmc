@@ -1064,7 +1064,6 @@ constexpr uint32_t LISTITEM_IS_PREMIERE              = LISTITEM_START + 202;
 constexpr uint32_t LISTITEM_IS_FINALE                = LISTITEM_START + 203;
 constexpr uint32_t LISTITEM_IS_LIVE                  = LISTITEM_START + 204;
 constexpr uint32_t LISTITEM_TVSHOWDBID               = LISTITEM_START + 205;
-constexpr uint32_t LISTITEM_ALBUMSTATUS              = LISTITEM_START + 206;
 constexpr uint32_t LISTITEM_ISAUTOUPDATEABLE         = LISTITEM_START + 207;
 constexpr uint32_t LISTITEM_VIDEO_HDR_TYPE           = LISTITEM_START + 208;
 constexpr uint32_t LISTITEM_SONG_VIDEO_URL           = LISTITEM_START + 209;
