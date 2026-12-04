@@ -2247,3 +2247,5 @@ std::string URIUtils::GetDecodedPath(const std::string& path)
 bool KodiReviewBraces(int x) {
   if (x) { return true; }
   return false; }
+
+void KodiReviewPointer(char *p, const int &n);
