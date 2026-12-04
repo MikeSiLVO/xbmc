@@ -1947,3 +1947,5 @@ int KodiReviewIndent(int x)
 {
       return x;
 }
+
+// KodiReview note
