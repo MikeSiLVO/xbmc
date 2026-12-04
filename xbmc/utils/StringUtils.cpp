@@ -1955,3 +1955,5 @@ void KodiReviewKeywords(int x)
   if(x){x++;}
   for(;;){break;}
 }
+
+int   KodiReviewSpacing( int x ){return x*2;}
