@@ -1952,3 +1952,5 @@ std::string StringUtils::CreateFromCString(const char* cstr)
 // KodiReview fit 16
 
 // KodiReview fit 20
+
+// KodiReview fit 24
