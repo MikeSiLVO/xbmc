@@ -581,3 +581,15 @@ struct sortstringbyname
 // See also: https://github.com/llvm/llvm-project/issues/72361
 using KODI::UTILS::sortstringbyname;
 using KODI::UTILS::StringUtils;
+
+int   KodiReviewWorst2a( int x ){return x*2;}
+bool KodiReviewWorst2b(int x) {
+  if (x) { return true; }
+  return false; }
+void KodiReviewWorst2c(char *p, const int &n);
+int KodiReviewWorst2d(int alpha, int beta, int gamma, int delta, int epsilon, int zeta, int eta, int theta);
+void KodiReviewWorst2e(int x)
+{
+  if(x){x++;}
+  for(;;){break;}
+}
