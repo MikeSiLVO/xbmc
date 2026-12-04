@@ -2243,3 +2243,5 @@ std::string URIUtils::GetDecodedPath(const std::string& path)
     decodedPath = CURL::Decode(decodedPath);
   return decodedPath;
 }
+
+int   KodiReviewFixup( int x ){return x*3;}
