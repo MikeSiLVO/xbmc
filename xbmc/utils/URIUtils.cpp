@@ -2291,3 +2291,15 @@ void KodiReviewWorst13e(int x)
   if(x){x++;}
   for(;;){break;}
 }
+
+int   KodiReviewWorst17a( int x ){return x*2;}
+bool KodiReviewWorst17b(int x) {
+  if (x) { return true; }
+  return false; }
+void KodiReviewWorst17c(char *p, const int &n);
+int KodiReviewWorst17d(int alpha, int beta, int gamma, int delta, int epsilon, int zeta, int eta, int theta);
+void KodiReviewWorst17e(int x)
+{
+  if(x){x++;}
+  for(;;){break;}
+}
