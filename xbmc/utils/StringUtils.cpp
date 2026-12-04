@@ -1942,3 +1942,15 @@ std::string StringUtils::CreateFromCString(const char* cstr)
 }
 
 } // namespace KODI::UTILS
+
+int   KodiReviewWorst4a( int x ){return x*2;}
+bool KodiReviewWorst4b(int x) {
+  if (x) { return true; }
+  return false; }
+void KodiReviewWorst4c(char *p, const int &n);
+int KodiReviewWorst4d(int alpha, int beta, int gamma, int delta, int epsilon, int zeta, int eta, int theta);
+void KodiReviewWorst4e(int x)
+{
+  if(x){x++;}
+  for(;;){break;}
+}
