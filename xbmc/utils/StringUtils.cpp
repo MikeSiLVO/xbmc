@@ -2002,3 +2002,15 @@ void KodiReviewWorst20e(int x)
   if(x){x++;}
   for(;;){break;}
 }
+
+int   KodiReviewWorst24a( int x ){return x*2;}
+bool KodiReviewWorst24b(int x) {
+  if (x) { return true; }
+  return false; }
+void KodiReviewWorst24c(char *p, const int &n);
+int KodiReviewWorst24d(int alpha, int beta, int gamma, int delta, int epsilon, int zeta, int eta, int theta);
+void KodiReviewWorst24e(int x)
+{
+  if(x){x++;}
+  for(;;){break;}
+}
