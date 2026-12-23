@@ -23,7 +23,7 @@ public:
   std::string Title(void) const;
   void SetTitle(const std::string &strTitle);
 
-  std::string Text(void) const;
+  const std::string& Text() const;
   void SetText(const std::string &strText);
 
   bool IsFinished(void) const { return m_bFinished; }
