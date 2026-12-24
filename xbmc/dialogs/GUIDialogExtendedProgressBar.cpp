@@ -23,17 +23,21 @@
 
 #define ITEM_SWITCH_TIME_MS       2000
 
-std::string CGUIDialogProgressBarHandle::Text(void) const
+const std::string& CGUIDialogProgressBarHandle::Text() const
 {
-  std::unique_lock lock(m_critSection);
-  std::string retVal(m_strText);
-  return retVal;
+  return m_strText;
 }
 
 void CGUIDialogProgressBarHandle::SetText(const std::string &strText)
 {
   std::unique_lock lock(m_critSection);
   m_strText = strText;
+}
+
+std::string CGUIDialogProgressBarHandle::Title(void) const
+{
+  std::unique_lock lock(m_critSection);
+  return m_strTitle;
 }
 
 void CGUIDialogProgressBarHandle::SetTitle(const std::string &strTitle)
